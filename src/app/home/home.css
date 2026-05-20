@@ -1,0 +1,52 @@
+.matcardcontainer {
+    display: flex;
+    padding: 50px;
+    gap: 20px;
+    justify-content: center;
+    ;
+}
+
+mat-card {
+  opacity: 0.7;
+}
+
+mat-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    opacity: 1;
+}
+
+.header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cardtitle {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: flex;
+    text-align: center;
+}
+.img {
+    height: auto;
+    width: 100%;
+    background: rgba(40, 40, 106, 0.7);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.fundodosite {
+    background-color:  #1f1e4d;
+    padding: 50px;
+    height: 100vh;
+}
+
+p {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    line-height: 1.5;
+}

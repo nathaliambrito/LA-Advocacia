@@ -1,0 +1,42 @@
+
+<mat-toolbar class="container">
+  <div style="flex-direction: column;">
+ <img mat-card-image src="assets/logo2.png" class="img">
+  </div>
+
+  <span class="spacer"></span>
+  <a href="#home" style="margin-right: 10px; align-items: center; display: flex; gap: 8px;"><mat-icon fontIcon="home" ></mat-icon> HOME </a> |
+  <a href="#sobre" style="margin-right: 10px; align-items: center; display: flex; gap: 8px;"><mat-icon fontIcon="info"></mat-icon> SOBRE</a> |
+  <a href="#contato" style="margin-right: 10px; align-items: center; display: flex; gap: 8px;"><mat-icon fontIcon="call"></mat-icon> CONTATO</a>
+
+</mat-toolbar>
+
+<div class="imagem-container">
+  <img src="assets/mulher.jpg" alt="Imagem mulher">
+
+  <div class="texto-sobre-imagem">
+    <h1>COMPROMISSO COM A JUSTIÇA E A ÉTICA</h1>
+    <p>Defesa responsável e dedicada dos seus direitos em todas as instâncias.</p>
+      <button class="btn-transparente" onclick="window.location.href='//wa.me/5521977173398?text=Oi%20gostaria%20de%20mais%20informações'">
+    Fale conosco
+  </button>
+  </div>
+</div>
+
+<a
+  href="https://wa.me/5521977173398?text=Oi%20gostaria%20de%20mais%20informações"
+  class="whatsapp-float"
+  target="_blank"
+  aria-label="Falar no WhatsApp"
+>
+  <i class="fab fa-whatsapp"></i>
+  
+</a>
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<app-home id="home"></app-home>
+<app-sobre id="sobre"></app-sobre>
+<app-contato id="contato"></app-contato>
+<router-outlet></router-outlet>

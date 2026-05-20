@@ -1,0 +1,10 @@
+.contatotexto {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 50px;
+    font-size: 20px;
+    background-color: #100f37;
+    color: white;
+}
